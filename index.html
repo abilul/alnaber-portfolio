@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#edf8ff">
+  <meta name="description" content="Portfolio of Alnaber S. Abilul — Information Technology student, aspiring web developer, and virtual assistant.">
+  <title>Alnaber S. Abilul | Portfolio</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.dataset.theme = localStorage.getItem('portfolio-theme') || 'light';</script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home"><span class="brand-mark">A</span><span>Alnaber<span class="brand-dot">.</span></span></a>
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode" title="Toggle theme"><span id="themeIcon">☾</span></button>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="status-dot"></span> OPEN TO LEARNING & OPPORTUNITIES</div>
+          <p class="intro">Hello, I'm</p>
+          <h1>Alnaber S.<br><span>Abilul.</span></h1>
+          <p class="hero-role">IT Student <span>·</span> Aspiring Web Developer <span>·</span> Virtual Assistant</p>
+          <p class="hero-text">I enjoy learning new technologies, building useful web experiences, and helping businesses stay organized through reliable digital support.</p>
+          <div class="hero-buttons">
+            <a class="button primary" href="#contact">Let's connect <span>↗</span></a>
+            <a class="button secondary" href="#skills">Explore my skills</a>
+          </div>
+          <div class="quick-info"><span>📍 Zamboanga City, Philippines</span><span>✉️ abilulalnaber@gmail.com</span></div>
+        </div>
+        <div class="hero-visual">
+          <div class="visual-orbit orbit-one"></div><div class="visual-orbit orbit-two"></div>
+          <div class="photo-card"><img src="assets/profile.png" alt="Portrait of Alnaber S. Abilul"></div>
+          <div class="float-card float-top"><span class="float-icon">✦</span><span><b>Always learning</b><small>Growing one skill at a time</small></span></div>
+          <div class="float-card float-bottom"><span class="float-icon blue">⌘</span><span><b>IT & Web</b><small>Creative problem solving</small></span></div>
+          <span class="decor decor-one"></span><span class="decor decor-two"></span>
+        </div>
+      </div>
+      <div class="container scroll-hint"><span></span> SCROLL TO EXPLORE</div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container section-grid">
+        <div><p class="section-kicker">A LITTLE ABOUT ME</p><h2>Curious mind.<br><span>Practical mindset.</span></h2></div>
+        <div class="about-copy"><p>I'm a friendly and dependable Information Technology student with strong communication skills in English and Tagalog. I enjoy helping online stores and service businesses manage customer inquiries through email and live chat, track orders, and update product listings or spreadsheets.</p><p>I'm organized, patient, and willing to learn. I value clear communication, teamwork, and adapting to new tasks while continuing to develop my technical skills.</p>
+          <div class="about-tags"><span>Communication</span><span>Problem solving</span><span>Teamwork</span><span>Continuous learning</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <div class="section-heading"><div><p class="section-kicker">WHAT I CAN DO</p><h2>Skills & <span>strengths</span></h2></div><p class="section-subtitle">A mix of technical knowledge, administrative abilities, and people skills that I'm continuing to build.</p></div>
+        <div class="skills-grid">
+          <article class="skill-card"><div class="skill-icon">🌐</div><h3>Languages</h3><p class="skill-desc">Communication across different settings.</p><div class="skill-list"><div><span>Tagalog</span><em>Native</em></div><div><span>English</span><em>Fluent</em></div></div></article>
+          <article class="skill-card featured"><div class="skill-icon">💻</div><h3>Web Development</h3><p class="skill-desc">Foundational frontend and backend development.</p><div class="chip-list"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>TypeScript</span><span>Node.js</span><span>PHP</span><span>Laravel</span></div></article>
+          <article class="skill-card"><div class="skill-icon">🗄️</div><h3>Database</h3><p class="skill-desc">Working knowledge of data storage tools.</p><div class="chip-list"><span>MySQL</span><span>MongoDB</span></div></article>
+          <article class="skill-card"><div class="skill-icon">🎨</div><h3>Design & Prototyping</h3><p class="skill-desc">Planning and presenting user experiences.</p><div class="chip-list"><span>UI/UX basics</span><span>Wireframing</span><span>Prototyping</span></div></article>
+          <article class="skill-card"><div class="skill-icon">🧰</div><h3>Tools & IT Knowledge</h3><p class="skill-desc">General technical and productivity skills.</p><div class="chip-list"><span>Networking basics</span><span>Git</span><span>GitHub</span><span>MS Word</span><span>PowerPoint</span><span>Excel</span></div></article>
+          <article class="skill-card"><div class="skill-icon">🤝</div><h3>Soft Skills</h3><p class="skill-desc">How I approach work and collaborate with others.</p><div class="chip-list"><span>Communication</span><span>Teamwork</span><span>Time management</span><span>Adaptability</span><span>Willingness to learn</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section education-section" id="education">
+      <div class="container education-wrap">
+        <div><p class="section-kicker">MY BACKGROUND</p><h2>Education & <span>learning</span></h2><p class="section-subtitle">Building a strong foundation in information technology.</p></div>
+        <article class="education-card"><div class="edu-year">4TH YEAR</div><div class="edu-content"><span class="edu-label">BACHELOR'S DEGREE</span><h3>Bachelor of Science in Information Technology</h3><p class="school">Zamboanga Peninsula Polytechnic State University</p><p>R.T. Lim Blvd, Baliwasan, Zamboanga City</p></div><div class="edu-symbol">✧</div></article>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-panel">
+        <div><p class="section-kicker">HAVE A PROJECT OR OPPORTUNITY?</p><h2>Let's make<br><span>something useful.</span></h2><p class="contact-copy">I'm happy to connect, learn about opportunities, and talk about how I can help.</p></div>
+        <div class="contact-links">
+          <a class="contact-item" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=abilulalnaber@gmail.com" target="_blank" rel="noopener noreferrer"><span class="contact-symbol">✉</span><span><small>EMAIL ME</small><b>abilulalnaber@gmail.com</b></span><span class="arrow">↗</span></a>
+          <a class="contact-item" href="tel:+639453428396"><span class="contact-symbol">☎</span><span><small>CALL / MESSAGE</small><b>0945 342 8396</b></span><span class="arrow">↗</span></a>
+          <a class="contact-item" href="https://www.linkedin.com/in/alnaber-s-abilul-1222ab289" target="_blank" rel="noopener noreferrer"><span class="contact-symbol">in</span><span><small>CONNECT ON LINKEDIN</small><b>Alnaber S. Abilul</b></span><span class="arrow">↗</span></a>
+          <a class="contact-item" href="https://github.com/abilul" target="_blank" rel="noopener noreferrer"><span class="contact-symbol">GH</span><span><small>VIEW ON GITHUB</small><b>@abilul</b></span><span class="arrow">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="container footer-inner"><a class="brand" href="#home"><span class="brand-mark">A</span><span>Alnaber<span class="brand-dot">.</span></span></a><p>Designed with care · <span id="year"></span> Alnaber S. Abilul</p><a href="#home" class="back-top">Back to top ↑</a></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
